@@ -187,14 +187,6 @@ const Map = () => {
 
         let contextFeatures:MapGeoJSONFeature[] | undefined = features?.filter(e => e?.layer?.id == 'contexts');
 
-        let contextExtrudeFeatures:MapGeoJSONFeature[] | undefined = features?.filter(e => e?.layer?.id == 'contexts-extrude');
-
-        if (useExcavationStore.getState().extrude && (contextExtrudeFeatures?.length ?? 0) > 0 && (features?.length ?? 0) > 0)  {
-          console.log('GIVING DATA');
-          return;
-
-        }
-
         if (useExcavationStore.getState().extrude )  {
           return;
 
@@ -217,7 +209,6 @@ const Map = () => {
           context: feature.properties?.Context_ID as string,
           type: feature.properties?.Ctx_type as string,
         }));
-        console.log('featuresFound', featuresFound);
 
         useExcavationStore.getState().setContextsFound(featuresFound);
 
@@ -296,7 +287,6 @@ const Map = () => {
               });
             }
           }
-          console.log('usableSourceContexts', usableSourceContexts);
 
           //sort in place by depth
           usableSourceContexts.sort((a, b) => Number(a.properties?.depth_new) - Number(b.properties?.depth_new));
@@ -318,7 +308,6 @@ const Map = () => {
             if ('coordinates' in f.geometry) extendBounds(bounds, f.geometry.coordinates);
           });
 
-          console.log('usableSourceContexts last' , usableSourceContexts);
 
 
         let geojsondata:GeoJSON.FeatureCollection  = {
@@ -335,7 +324,6 @@ const Map = () => {
         let smallSize = window.matchMedia('(max-width: 767px)').matches ? true:false;
 
         if (!smallSize) {
-          console.log('IN smallSize');
           padding= {top: 120, bottom:120, left: 300, right: 120};
           zoom=20;
         } 

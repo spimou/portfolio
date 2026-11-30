@@ -1,8 +1,16 @@
 import { useRef, type PointerEvent, type ReactNode } from 'react'
 import { Box, Flex } from '@chakra-ui/react'
 
-const SPOT_RADIUS = 120
-const COORDS_OFFSET = 2
+const SPOT_WIDTH = 300
+const SPOT_HEIGHT = 200
+const SPOT_CORNER = 16
+const CAPTION_GAP = 6
+
+// window edges, centred on the pointer; far off-screen while the pointer is away
+const SPOT_LEFT = `calc(var(--spot-x, -1000px) - ${SPOT_WIDTH / 2}px)`
+const SPOT_TOP = `calc(var(--spot-y, -1000px) - ${SPOT_HEIGHT / 2}px)`
+const SPOT_RIGHT = `calc(100% - var(--spot-x, -1000px) - ${SPOT_WIDTH / 2}px)`
+const SPOT_BOTTOM = `calc(100% - var(--spot-y, -1000px) - ${SPOT_HEIGHT / 2}px)`
 
 interface HeroSpotlightProps {
   image: string
@@ -10,8 +18,7 @@ interface HeroSpotlightProps {
 }
 
 function HeroSpotlight({ image, children }: HeroSpotlightProps) {
-  const xRef = useRef<HTMLDivElement>(null)
-  const yRef = useRef<HTMLDivElement>(null)
+  const coordsRef = useRef<HTMLDivElement>(null)
 
   const moveSpot = (e: PointerEvent<HTMLDivElement>) => {
     const rect = e.currentTarget.getBoundingClientRect()
@@ -19,15 +26,14 @@ function HeroSpotlight({ image, children }: HeroSpotlightProps) {
     const y = Math.round(e.clientY - rect.top)
     e.currentTarget.style.setProperty('--spot-x', `${x}px`)
     e.currentTarget.style.setProperty('--spot-y', `${y}px`)
-    e.currentTarget.style.setProperty('--coords-visibility', 'visible')
-    if (xRef.current) xRef.current.textContent = `X : ${x}`
-    if (yRef.current) yRef.current.textContent = `Y : ${y}`
+    e.currentTarget.style.setProperty('--spot-visibility', 'visible')
+    if (coordsRef.current) coordsRef.current.textContent = `X ${x} · Y ${y}`
   }
 
   const hideSpot = (e: PointerEvent<HTMLDivElement>) => {
     e.currentTarget.style.removeProperty('--spot-x')
     e.currentTarget.style.removeProperty('--spot-y')
-    e.currentTarget.style.removeProperty('--coords-visibility')
+    e.currentTarget.style.removeProperty('--spot-visibility')
   }
 
   return (
@@ -37,50 +43,61 @@ function HeroSpotlight({ image, children }: HeroSpotlightProps) {
       w="100%"
       minH="70vh"
       bgColor="bg.hero"
-      cursor="crosshair"
       maskImage="linear-gradient(to bottom, black calc(100% - 40px), transparent)"
       onPointerMove={moveSpot}
       onPointerLeave={hideSpot}
     >
-      {/* dimmed + blurred; negative inset hides the soft blur edges */}
+      {/* muted + blurred; negative inset hides the soft blur edges */}
       <Box
         aria-hidden
         position="absolute"
         inset="-8px"
         bgImage={`url("${image}")`}
         bgPos="center"
-        filter="blur(3px) brightness(0.45)"
+        filter="blur(2px) brightness(0.6) saturate(0.4)"
       />
-      {/* original image, visible only inside the circle */}
+      {/* original image, visible only inside the window */}
       <Box
         aria-hidden
         position="absolute"
         inset="0"
         bgImage={`url("${image}")`}
         bgPos="center"
-        maskImage={`radial-gradient(circle ${SPOT_RADIUS}px at var(--spot-x, -100px) var(--spot-y, -100px), black 95%, transparent 100%)`}
+        clipPath={`inset(${SPOT_TOP} ${SPOT_RIGHT} ${SPOT_BOTTOM} ${SPOT_LEFT} round ${SPOT_CORNER}px)`}
       />
       <Flex position="relative" w="100%">
         {children}
       </Flex>
-      {/* mouse coordinates, relative to the hero's top-left corner */}
+      {/* window frame; separate element because clip-path would cut off its border and shadow */}
       <Box
         aria-hidden
         position="absolute"
-        left={`calc(var(--spot-x, 0px) + ${COORDS_OFFSET}px)`}
-        top={`calc(var(--spot-y, 0px) + ${COORDS_OFFSET}px)`}
-        visibility="var(--coords-visibility, hidden)"
+        left={SPOT_LEFT}
+        top={SPOT_TOP}
+        w={`${SPOT_WIDTH}px`}
+        h={`${SPOT_HEIGHT}px`}
+        border="1px solid"
+        borderColor="brand.background/60"
+        borderRadius={`${SPOT_CORNER}px`}
+        boxShadow="0 4px 16px rgba(0, 0, 0, 0.35)"
+        visibility="var(--spot-visibility, hidden)"
+        pointerEvents="none"
+      />
+      {/* pointer coordinates, relative to the hero's top-left corner, captioned under the window */}
+      <Box
+        ref={coordsRef}
+        aria-hidden
+        position="absolute"
+        left={SPOT_LEFT}
+        top={`calc(var(--spot-y, -1000px) + ${SPOT_HEIGHT / 2 + CAPTION_GAP}px)`}
+        visibility="var(--spot-visibility, hidden)"
         pointerEvents="none"
         fontFamily="mono"
-        fontSize="0.75rem"
-        lineHeight="1.25"
+        fontSize="0.7rem"
         whiteSpace="nowrap"
-        p="2px" 
+        textShadow="0 1px 2px rgba(0, 0, 0, 0.8)"
         color="brand.background"
-      > 
-         <div ref={xRef} />
-        <div ref={yRef} />
-      </Box>
+      />
     </Flex>
   )
 }

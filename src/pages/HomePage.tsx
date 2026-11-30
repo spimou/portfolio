@@ -109,31 +109,31 @@ function HomePage() {
               objectFit="cover"
               flex="none"
               border="2px solid"
-              borderColor="brand.accent"
+              borderColor="brand.textSoft"
             />
             <Flex
               direction="column"
               align={{ base: 'flex-start', lg: 'flex-start' }}
               textAlign={{ base: 'left', lg: 'left' }}
             >
-              <Text fontSize="1rem" m="2px" p="5px" bg="brand.accent" color="brand.background">
+              <Text fontSize="1rem" m="2px" p="5px" bg="brand.background" color="brand.textSoft">
                 Hi, I am
               </Text>
               <Heading
                 as="h1"
                 fontSize="1.25rem"
                 lineHeight="1.25"
-                color="brand.background"
-                bg="brand.accent"
+                color="brand.textSoft"
+                bg="brand.background"
                 m="2px"
                 p="5px"
               >
                 Spiros Mousouris , PhD
               </Heading>
-              <Text fontSize="1rem" m="2px" p="5px" bg="brand.accent" color="brand.background">
+              <Text fontSize="1rem" m="2px" p="5px" bg="brand.background" color="brand.textSoft">
                 Software Developer & GeoData Viz
               </Text>
-              <Text  fontSize="1rem" m="2px" p="5px" bg="brand.accent" color="brand.background"></Text>
+              <Text  fontSize="1rem" m="2px" p="5px" bg="brand.accent" color="brand.accent"></Text>
             </Flex>
           </Flex>
 
@@ -148,8 +148,8 @@ function HomePage() {
               as="h1"
               fontSize="2rem"
               lineHeight="1.25"
-              color="brand.background"
-              bg="brand.accent"
+              color="brand.textSoft"
+              bg="brand.background"
               m="2px"
               p="5px"
               w={{ base: '100%', md: '65%' }}
@@ -157,10 +157,10 @@ function HomePage() {
               I build apps that make data easier to explore and understand.
             </Heading>
 
-            <Text w={{ base: '100%', md: '80%' }} fontSize="1rem" m="2px" p="5px" bg="brand.accent" color="brand.background">
+            <Text w={{ base: '100%', md: '80%' }} fontSize="1rem" m="2px" p="5px" bg="brand.background" color="brand.textSoft">
               I develop apps that uncover patterns and make sense of information. <i>After all, storytelling is dynamic spatiotemporal data.</i>
             </Text>
-            <Text  fontSize="1rem" m="2px" p="5px" bg="brand.accent" color="brand.background"></Text>
+            <Text  fontSize="1rem" m="2px" p="5px" bg="brand.accent" color="brand.accent"></Text>
           </Flex>
         </Flex>
       </HeroSpotlight>

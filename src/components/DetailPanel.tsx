@@ -111,7 +111,7 @@ const DetailPanel = () => {
               </Stack>
             </Drawer.Body>
             <Drawer.CloseTrigger asChild position="absolute" top="3" right="3">
-              <CloseButton size="sm" />
+              <CloseButton size="sm" color="brand.text" />
             </Drawer.CloseTrigger>
           </Drawer.Content>
         </Drawer.Positioner>

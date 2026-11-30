@@ -1,4 +1,4 @@
-import { Flex, Heading, Image, Link, List, Text } from '@chakra-ui/react'
+import { Flex, Heading, Image, List, Text } from '@chakra-ui/react'
 
 export interface Project {
   company: string
@@ -10,7 +10,7 @@ export interface Project {
   url: string
 }
 
-function ProjectCard({ company, years, title, image, imageAlt, points, url }: Project) {
+function ProjectCard({ company, years, title, image, imageAlt, points }: Project) {
   return (
     <Flex
       direction="column"

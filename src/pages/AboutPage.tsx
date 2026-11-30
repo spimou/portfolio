@@ -98,13 +98,14 @@ function AboutPage() {
 
           <Heading as="h2" fontSize="lg">Single Digital Map (SDM)</Heading>
           <Text color="fg.muted" fontSize="sm">Front-End Developer, Terra – Mapping the Globe · 12 / 2023 – 08 / 2026</Text>
-          <Link href="https://sdigmap.tee.gov.gr/sdmportal/" target="_blank" rel="noreferrer" color="brand.textSoft" fontSize="sm" wordBreak="break-all" alignSelf="flex-start">
-            [ https://sdigmap.tee.gov.gr/sdmportal/ ]
+          <Link textDecoration="underline" href="https://sdigmap.tee.gov.gr/sdmportal/" target="_blank" rel="noreferrer" color="brand.textSoft" fontSize="sm" wordBreak="break-all" alignSelf="flex-start">
+            https://sdigmap.tee.gov.gr/sdmportal/
           </Link>
           <List.Root ps="5" mt="2">
-            <List.Item>Developed the front-end to CRUD government issues and resolutions. Contains map-based functionality to find and project issues.</List.Item>
+            <List.Item>Developed the front-end to CRUD government issues and resolutions. </List.Item>
+            <List.Item>Contains map-based functionality to find and project issues.</List.Item>
           </List.Root>
-          <Text color="fg.muted" fontSize="sm" mt="2" mb="6">
+          <Text color="brand.textGhost" fontSize="sm" mt="2" mb="6">
             TypeScript | React | React Router | React Query Builder | Axios | Zustand | ArcGIS Experience Builder | ArcGIS Online
           </Text>
 
@@ -115,27 +116,27 @@ function AboutPage() {
             <List.Item>UX prototyping in Figma</List.Item>
             <List.Item>Developed demos for real-time geodata using React and ArcGIS Maps SDK</List.Item>
           </List.Root>
-          <Text color="fg.muted" fontSize="sm" mt="2" mb="6">
+          <Text color="brand.textGhost" fontSize="sm" mt="2" mb="6">
             React | TypeScript | Python | ArcGIS Maps SDK for JavaScript | ArcGIS Velocity | Figma
           </Text>
 
           <Heading as="h2" fontSize="lg">Sikyon Excavation Map, first version</Heading>
           <Text color="fg.muted" fontSize="sm">Full Stack Developer, Data Geovisualization, Dipylon · 02 / 2022 – 10 / 2023</Text>
-          <Link href="https://v1.sikyonexcavation.gr/" target="_blank" rel="noreferrer" color="brand.textSoft" fontSize="sm" wordBreak="break-all" alignSelf="flex-start">
-            [ https://v1.sikyonexcavation.gr/ ]
+          <Link textDecoration="underline" href="https://v1.sikyonexcavation.gr/" target="_blank" rel="noreferrer" color="brand.textSoft" fontSize="sm" wordBreak="break-all" alignSelf="flex-start">
+            https://v1.sikyonexcavation.gr/
           </Link>
           <List.Root ps="5" mt="2">
-            <List.Item>Map-based web application for exploring excavation data through category-based filtering, spatial inclusion and interactive map navigation</List.Item>
-            <List.Item>Designed a polygon-extrusion solution to visually distinguish selected areas and reduce overlapping</List.Item>
+            <List.Item>Application for exploring excavation data through categories and spatial inclusion</List.Item>
+            <List.Item>Designed a polygon-extrusion solution to visually distinguish overlapping areas </List.Item>
           </List.Root>
-          <Text color="fg.muted" fontSize="sm" mt="2" mb="6">
+          <Text color="brand.textGhost" fontSize="sm" mt="2" mb="6">
             React | React Router | mapbox.js | turf.js | Axios | Node.js | express.js | Geoserver | PostgreSQL | PostGIS | QGIS | Figma
           </Text>
 
           <Heading as="h2" fontSize="lg">VesselQUAD</Heading>
           <Text color="fg.muted" fontSize="sm">Full Stack Developer, Propulsion Analytics · 07 / 2019 – 02 / 2021</Text>
-          <Link href="https://propulsionanalytics.com/VesselQUAD/" target="_blank" rel="noreferrer" color="brand.textSoft" fontSize="sm" wordBreak="break-all" alignSelf="flex-start">
-            [ https://propulsionanalytics.com/VesselQUAD/ ]
+          <Link textDecoration="underline" href="https://propulsionanalytics.com/VesselQUAD/" target="_blank" rel="noreferrer" color="brand.textSoft" fontSize="sm" wordBreak="break-all" alignSelf="flex-start">
+            https://propulsionanalytics.com/VesselQUAD/
           </Link>
           <List.Root ps="5" mt="2">
             <List.Item>Co-developed a custom web platform for visualizing vessel data and metrics.</List.Item>
@@ -143,7 +144,7 @@ function AboutPage() {
             <List.Item>Implemented role-based access control to support different user categories and permission levels.</List.Item>
             <List.Item>Integrated WebSockets to stream large data volumes to feed data-driven charts</List.Item>
           </List.Root>
-          <Text color="fg.muted" fontSize="sm" mt="2" mb="6">
+          <Text color="brand.textGhost" fontSize="sm" mt="2" mb="6">
             Node.js | express.js | WebSockets | Vue.js | Vuetify | Highcharts.js
           </Text>
 
@@ -154,34 +155,108 @@ function AboutPage() {
             <List.Item>Translated design mockups into responsive web pages</List.Item>
             <List.Item>Implemented interactive UI elements and integrated front-end pages with PHP and MySQL back-end functionality.</List.Item>
           </List.Root>
-          <Text color="fg.muted" fontSize="sm" mt="2">
+          <Text color="brand.textGhost" fontSize="sm" mt="2">
             HTML5 | CSS3 | JavaScript | jQuery | Responsive Web Design | PHP | MySQL | phpMyAdmin
           </Text>
         </PageArticle>
 
         <PageArticle>
           <Heading as="h1">// Skills & Expertise</Heading>
-          <List.Root ps="5" gap="1">
-            <List.Item><Text><b>Programming Languages</b> : SQL , JavaScript , TypeScript , Python</Text></List.Item>
-            <List.Item><Text><b>Databases</b> : PostgreSQL</Text></List.Item>
-            <List.Item><Text><b>Back-End & REST APIs</b> : Node.js , Express.js , WebSockets</Text></List.Item>
-            <List.Item><Text><b>GIS & GeoData Visualization</b> : Geoserver , Mapbox , MapLibre , PostGIS</Text></List.Item>
-            <List.Item><Text><b>Front-End</b> : React , React Router , Zustand</Text></List.Item>
-            <List.Item><Text><b>UX prototyping</b> : Figma</Text></List.Item>
-            <List.Item><Text><b>AI-Assisted Development</b> : Claude Code</Text></List.Item>
-            <List.Item><Text><b>Semantic Web & Knowledge Engineering</b> : RDF , OWL , Protégé , Apache Jena Fuseki , SPARQL , SWRL</Text></List.Item>
-            <List.Item><Text><b>Version Control Systems</b> : Git</Text></List.Item>
-            <List.Item><Text><b>Containerization</b> : Docker</Text></List.Item>
+          <List.Root ps="5" mt="2" gap="3">
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" fontWeight="normal">Programming Languages</Heading>
+                <Text>SQL , JavaScript , TypeScript , Python</Text>
+              </div>
+            </List.Item>
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" fontWeight="normal">Databases</Heading>
+                <Text>PostgreSQL</Text>
+              </div>
+            </List.Item>
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" fontWeight="normal">Back-End & REST APIs</Heading>
+                <Text>Node.js , Express.js , WebSockets</Text>
+              </div>
+            </List.Item>
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" fontWeight="normal">GIS & GeoData Visualization</Heading>
+                <Text>Geoserver , Mapbox , MapLibre , PostGIS</Text>
+              </div>
+            </List.Item>
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" fontWeight="normal">Front-End</Heading>
+                <Text>React , React Router , Zustand</Text>
+              </div>
+            </List.Item>
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" fontWeight="normal">UX prototyping</Heading>
+                <Text>Figma</Text>
+              </div>
+            </List.Item>
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" fontWeight="normal">AI-Assisted Development</Heading>
+                <Text>Claude Code</Text>
+              </div>
+            </List.Item>
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" fontWeight="normal">Semantic Web & Knowledge Engineering</Heading>
+                <Text>RDF , OWL , Protégé , Apache Jena Fuseki , SPARQL , SWRL</Text>
+              </div>
+            </List.Item>
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" fontWeight="normal">Version Control Systems</Heading>
+                <Text>Git</Text>
+              </div>
+            </List.Item>
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" fontWeight="normal">Containerization</Heading>
+                <Text>Docker</Text>
+              </div>
+            </List.Item>
           </List.Root>
         </PageArticle>
 
-                <PageArticle>
+        <PageArticle>
           <Heading as="h1">// Education</Heading>
-          <List.Root ps="5" gap="1">
-            <List.Item><Text><b>Data Visualization Mentorship Program</b> , (2026)<p>Data Visualization Society</p></Text></List.Item>
-            <List.Item><Text><b>PhD in Cultural Informatics</b> , (2019 – 2026)<p>Department of Cultural Technology and Communication, University of the Aegean</p></Text></List.Item>
-            <List.Item><Text><b>MSc in Cultural Technology and Communication </b> , (2009 – 2011)<p>Department of Cultural Technology and Communication, University of the Aegean</p></Text></List.Item>
-            <List.Item><Text><b>BSc in Cultural Heritage Management and New Technologies </b> , (2005 – 2009)<p>Department of Cultural Heritage Management and New Technologies, University of Ioannina. </p></Text></List.Item>
+          <List.Root ps="5" mt="2" gap="3">
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" display="inline">Data Visualization Mentorship Program</Heading>
+                <Text as="span" color="fg.muted" fontSize="sm">{' , '}2026</Text>
+                <Text>Data Visualization Society</Text>
+              </div>
+            </List.Item>
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" display="inline">PhD in Cultural Informatics</Heading>
+                <Text as="span" color="fg.muted" fontSize="sm">{' , '}2019 – 2026</Text>
+                <Text>Department of Cultural Technology and Communication, University of the Aegean</Text>
+              </div>
+            </List.Item>
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" display="inline">MSc in Cultural Technology and Communication</Heading>
+                <Text as="span" color="fg.muted" fontSize="sm">{' , '}2009 – 2011</Text>
+                <Text>Department of Cultural Technology and Communication, University of the Aegean</Text>
+              </div>
+            </List.Item>
+            <List.Item>
+              <div>
+                <Heading as="h2" fontSize="lg" display="inline">BSc in Cultural Heritage Management and New Technologies</Heading>
+                <Text as="span" color="fg.muted" fontSize="sm">{' , '}2005 – 2009</Text>
+                <Text>Department of Cultural Heritage Management and New Technologies, University of Ioannina.</Text>
+              </div>
+            </List.Item>
           </List.Root>
         </PageArticle>
 
@@ -201,7 +276,7 @@ function AboutPage() {
             <List.Item>
               <Text>
                 Mousouris, S., Lolos, Y., Giannakoula, C. <cite>“Methodology and guidelines for geovisualizing archaeological excavation data: the case of Sikyon, Greece”</cite>. In: Journal Of Greek Archaeology 2024{' '}
-                <Link href="https://doi.org/10.32028/jga.v9i.2734" target="_blank" rel="noreferrer" color="brand.textSoft" wordBreak="break-all">
+                <Link textDecoration="underline" href="https://doi.org/10.32028/jga.v9i.2734" target="_blank" rel="noreferrer" color="brand.textSoft" wordBreak="break-all">
                   https://doi.org/10.32028/jga.v9i.2734
                 </Link>
               </Text>
@@ -210,7 +285,7 @@ function AboutPage() {
             <List.Item>
               <Text>
                 Mousouris, S., Kavakli, E. <cite>“Towards a reference model for addressing the cultural snapshot phenomenon in cultural mapping libraries”</cite>. In: Int. J. Metadata, Semantics and Ontologies 2024, 17, 1.{' '}
-                <Link href="https://doi.org/10.1504/ijmso.2024.145509" target="_blank" rel="noreferrer" color="brand.textSoft" wordBreak="break-all">
+                <Link textDecoration="underline" href="https://doi.org/10.1504/ijmso.2024.145509" target="_blank" rel="noreferrer" color="brand.textSoft" wordBreak="break-all">
                   https://doi.org/10.1504/ijmso.2024.145509
                 </Link>
               </Text>
@@ -219,7 +294,7 @@ function AboutPage() {
             <List.Item>
               <Text>
                 Mousouris, S., Kavakli, E. <cite>“Towards Addressing the Cultural Snapshot Phenomenon in Cultural Mapping Libraries”</cite>. In: Metadata and Semantic Research. MTSR 2022. Communications in Computer and Information Science, 1789. Springer.{' '}
-                <Link href="https://doi.org/10.1007/978-3-031-39141-5_10" target="_blank" rel="noreferrer" color="brand.textSoft" wordBreak="break-all">
+                <Link textDecoration="underline" href="https://doi.org/10.1007/978-3-031-39141-5_10" target="_blank" rel="noreferrer" color="brand.textSoft" wordBreak="break-all">
                   https://doi.org/10.1007/978-3-031-39141-5_10
                 </Link>
               </Text>
