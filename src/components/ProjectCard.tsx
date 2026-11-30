@@ -33,7 +33,7 @@ function ProjectCard({ company, years, title, image, imageAlt, points, url }: Pr
           <List.Item key={point}>{point}</List.Item>
         ))}
       </List.Root>
-      <Link
+      {/* <Link
         href={url}
         target="_blank"
         rel="noreferrer"
@@ -46,7 +46,7 @@ function ProjectCard({ company, years, title, image, imageAlt, points, url }: Pr
         _hover={{ color: 'brand.secondary', textDecoration: 'none' }}
       >
         →
-      </Link>
+      </Link> */}
     </Flex>
   )
 }

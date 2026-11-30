@@ -5,7 +5,13 @@ import DownloadCvButton from '../components/DownloadCvButton'
 
 function AboutPage() {
   return (
-    <Flex direction="column">
+    <Flex
+      direction="column"
+      css={{
+        '& .chakra-list__item': { my: '3px' },
+        '& cite': { fontStyle: 'italic' },
+      }}
+    >
       <PageSection>
 
         <PageArticle>
@@ -19,7 +25,7 @@ function AboutPage() {
                 <Timeline.Indicator bg="brand.accent" />
               </Timeline.Connector>
               <Timeline.Content>
-                <Timeline.Title as="h2" fontSize="lg">Front-End Developer, Terra – Mapping the Globe</Timeline.Title>
+                <Timeline.Title as="h2" fontSize="lg">Front-End Developer , Terra – Mapping the Globe</Timeline.Title>
                 <Timeline.Description color="fg.muted">12 / 2023 – 08 / 2026</Timeline.Description>
                 <Text>Developed large-scale web GIS apps for the private and the public sector</Text>
               </Timeline.Content>
@@ -31,7 +37,7 @@ function AboutPage() {
                 <Timeline.Indicator bg="brand.accent" />
               </Timeline.Connector>
               <Timeline.Content>
-                <Timeline.Title as="h2" fontSize="lg">Full Stack Developer, Geodata Visualization, Dipylon</Timeline.Title>
+                <Timeline.Title as="h2" fontSize="lg">Full Stack Developer , Geodata Visualization, Dipylon</Timeline.Title>
                 <Timeline.Description color="fg.muted">02 / 2022 – 10 / 2023</Timeline.Description>
                 <Text>Developed custom geovisualization and storytelling apps for archaeological and cultural data</Text>
               </Timeline.Content>
@@ -43,7 +49,7 @@ function AboutPage() {
                 <Timeline.Indicator bg="brand.accent" />
               </Timeline.Connector>
               <Timeline.Content>
-                <Timeline.Title as="h2" fontSize="lg">Full Stack Developer, Propulsion Analytics</Timeline.Title>
+                <Timeline.Title as="h2" fontSize="lg">Full Stack Developer , Propulsion Analytics</Timeline.Title>
                 <Timeline.Description color="fg.muted">07 / 2019 – 02 / 2021</Timeline.Description>
                 <Text>Co-developed a custom web platform for visualizing vessel data and performance metrics</Text>
               </Timeline.Content>
@@ -55,7 +61,7 @@ function AboutPage() {
                 <Timeline.Indicator bg="brand.accent" />
               </Timeline.Connector>
               <Timeline.Content>
-                <Timeline.Title as="h2" fontSize="lg">Academic Researcher, University of Patras</Timeline.Title>
+                <Timeline.Title as="h2" fontSize="lg">Academic Researcher , University of Patras</Timeline.Title>
                 <Timeline.Description color="fg.muted">03 / 2017 – 06 / 2019</Timeline.Description>
                 <Text>Developed map-based solutions for cultural data</Text>
               </Timeline.Content>
@@ -67,7 +73,7 @@ function AboutPage() {
                 <Timeline.Indicator bg="brand.accent" />
               </Timeline.Connector>
               <Timeline.Content>
-                <Timeline.Title as="h2" fontSize="lg">Front-End Developer, Biblop</Timeline.Title>
+                <Timeline.Title as="h2" fontSize="lg">Front-End Developer , Biblop</Timeline.Title>
                 <Timeline.Description color="fg.muted">05 / 2016 – 02 / 2017</Timeline.Description>
                 <Text>Developed custom, responsive front-end UIs</Text>
               </Timeline.Content>
@@ -79,7 +85,7 @@ function AboutPage() {
                 <Timeline.Indicator bg="brand.accent" />
               </Timeline.Connector>
               <Timeline.Content>
-                <Timeline.Title as="h2" fontSize="lg">Academic Researcher, University of Patras</Timeline.Title>
+                <Timeline.Title as="h2" fontSize="lg">Academic Researcher , University of Patras</Timeline.Title>
                 <Timeline.Description color="fg.muted">08 / 2012 – 01 / 2015</Timeline.Description>
                 <Text>Developed map-based solutions for cultural data</Text>
               </Timeline.Content>
@@ -92,7 +98,7 @@ function AboutPage() {
 
           <Heading as="h2" fontSize="lg">Single Digital Map (SDM)</Heading>
           <Text color="fg.muted" fontSize="sm">Front-End Developer, Terra – Mapping the Globe · 12 / 2023 – 08 / 2026</Text>
-          <Link href="https://sdigmap.tee.gov.gr/sdmportal/" target="_blank" rel="noreferrer" color="brand.textGhost" fontSize="sm" wordBreak="break-all" alignSelf="flex-start">
+          <Link href="https://sdigmap.tee.gov.gr/sdmportal/" target="_blank" rel="noreferrer" color="brand.textSoft" fontSize="sm" wordBreak="break-all" alignSelf="flex-start">
             [ https://sdigmap.tee.gov.gr/sdmportal/ ]
           </Link>
           <List.Root ps="5" mt="2">
@@ -115,7 +121,7 @@ function AboutPage() {
 
           <Heading as="h2" fontSize="lg">Sikyon Excavation Map, first version</Heading>
           <Text color="fg.muted" fontSize="sm">Full Stack Developer, Data Geovisualization, Dipylon · 02 / 2022 – 10 / 2023</Text>
-          <Link href="https://v1.sikyonexcavation.gr/" target="_blank" rel="noreferrer" color="brand.textGhost" fontSize="sm" wordBreak="break-all" alignSelf="flex-start">
+          <Link href="https://v1.sikyonexcavation.gr/" target="_blank" rel="noreferrer" color="brand.textSoft" fontSize="sm" wordBreak="break-all" alignSelf="flex-start">
             [ https://v1.sikyonexcavation.gr/ ]
           </Link>
           <List.Root ps="5" mt="2">
@@ -128,7 +134,7 @@ function AboutPage() {
 
           <Heading as="h2" fontSize="lg">VesselQUAD</Heading>
           <Text color="fg.muted" fontSize="sm">Full Stack Developer, Propulsion Analytics · 07 / 2019 – 02 / 2021</Text>
-          <Link href="https://propulsionanalytics.com/VesselQUAD/" target="_blank" rel="noreferrer" color="brand.textGhost" fontSize="sm" wordBreak="break-all" alignSelf="flex-start">
+          <Link href="https://propulsionanalytics.com/VesselQUAD/" target="_blank" rel="noreferrer" color="brand.textSoft" fontSize="sm" wordBreak="break-all" alignSelf="flex-start">
             [ https://propulsionanalytics.com/VesselQUAD/ ]
           </Link>
           <List.Root ps="5" mt="2">
@@ -156,16 +162,26 @@ function AboutPage() {
         <PageArticle>
           <Heading as="h1">Skills & Expertise</Heading>
           <List.Root ps="5" gap="1">
-            <List.Item><Text><b>Programming Languages:</b> SQL, JavaScript, TypeScript, Python</Text></List.Item>
-            <List.Item><Text><b>Databases:</b> PostgreSQL</Text></List.Item>
-            <List.Item><Text><b>Back-End:</b> Node.js, Express.js</Text></List.Item>
-            <List.Item><Text><b>GIS & Geospatial:</b> Geoserver, mapbox, PostGIS, QGIS</Text></List.Item>
-            <List.Item><Text><b>Front-End:</b> React, React Router, Zustand</Text></List.Item>
-            <List.Item><Text><b>UX prototyping:</b> Figma</Text></List.Item>
-            <List.Item><Text><b>AI-Assisted Development:</b> Claude Code</Text></List.Item>
-            <List.Item><Text><b>Semantic Web & Knowledge Engineering:</b> RDF, OWL, Protégé, Apache Jena Fuseki, SPARQL, SWRL</Text></List.Item>
-            <List.Item><Text><b>Version Control Systems:</b> Git</Text></List.Item>
-            <List.Item><Text><b>Containerization:</b> Docker</Text></List.Item>
+            <List.Item><Text><b>Programming Languages</b> : SQL , JavaScript , TypeScript , Python</Text></List.Item>
+            <List.Item><Text><b>Databases</b> : PostgreSQL</Text></List.Item>
+            <List.Item><Text><b>Back-End & REST APIs</b> : Node.js , Express.js , WebSockets</Text></List.Item>
+            <List.Item><Text><b>GIS & GeoData Visualization</b> : Geoserver , Mapbox , MapLibre , PostGIS</Text></List.Item>
+            <List.Item><Text><b>Front-End</b> : React , React Router , Zustand</Text></List.Item>
+            <List.Item><Text><b>UX prototyping</b> : Figma</Text></List.Item>
+            <List.Item><Text><b>AI-Assisted Development</b> : Claude Code</Text></List.Item>
+            <List.Item><Text><b>Semantic Web & Knowledge Engineering</b> : RDF , OWL , Protégé , Apache Jena Fuseki , SPARQL , SWRL</Text></List.Item>
+            <List.Item><Text><b>Version Control Systems</b> : Git</Text></List.Item>
+            <List.Item><Text><b>Containerization</b> : Docker</Text></List.Item>
+          </List.Root>
+        </PageArticle>
+
+                <PageArticle>
+          <Heading as="h1">Education</Heading>
+          <List.Root ps="5" gap="1">
+            <List.Item><Text><b>Data Visualization Mentorship Program</b> , (2026)<p>Data Visualization Society</p></Text></List.Item>
+            <List.Item><Text><b>PhD in Cultural Informatics</b> , (2019 – 2026)<p>Department of Cultural Technology and Communication, University of the Aegean</p></Text></List.Item>
+            <List.Item><Text><b>MSc in Cultural Technology and Communication </b> , (2009 – 2011)<p>Department of Cultural Technology and Communication, University of the Aegean</p></Text></List.Item>
+            <List.Item><Text><b>BSc in Cultural Heritage Management and New Technologies </b> , (2005 – 2009)<p>Department of Cultural Heritage Management and New Technologies, University of Ioannina. </p></Text></List.Item>
           </List.Root>
         </PageArticle>
 
@@ -184,16 +200,26 @@ function AboutPage() {
             </List.Item>
             <List.Item>
               <Text>
+                Mousouris, S., Lolos, Y., Giannakoula, C. <cite>“Methodology and guidelines for geovisualizing archaeological excavation data: the case of Sikyon, Greece”</cite>. In: Journal Of Greek Archaeology 2024{' '}
+                <Link href="https://doi.org/10.32028/jga.v9i.2734" target="_blank" rel="noreferrer" color="brand.textSoft" wordBreak="break-all">
+                  https://doi.org/10.32028/jga.v9i.2734
+                </Link>
+              </Text>
+            </List.Item>
+            
+            <List.Item>
+              <Text>
                 Mousouris, S., Kavakli, E. <cite>“Towards a reference model for addressing the cultural snapshot phenomenon in cultural mapping libraries”</cite>. In: Int. J. Metadata, Semantics and Ontologies 2024, 17, 1.{' '}
-                <Link href="https://doi.org/10.1504/ijmso.2024.145509" target="_blank" rel="noreferrer" color="brand.textGhost" wordBreak="break-all">
+                <Link href="https://doi.org/10.1504/ijmso.2024.145509" target="_blank" rel="noreferrer" color="brand.textSoft" wordBreak="break-all">
                   https://doi.org/10.1504/ijmso.2024.145509
                 </Link>
               </Text>
             </List.Item>
+
             <List.Item>
               <Text>
                 Mousouris, S., Kavakli, E. <cite>“Towards Addressing the Cultural Snapshot Phenomenon in Cultural Mapping Libraries”</cite>. In: Metadata and Semantic Research. MTSR 2022. Communications in Computer and Information Science, 1789. Springer.{' '}
-                <Link href="https://doi.org/10.1007/978-3-031-39141-5_10" target="_blank" rel="noreferrer" color="brand.textGhost" wordBreak="break-all">
+                <Link href="https://doi.org/10.1007/978-3-031-39141-5_10" target="_blank" rel="noreferrer" color="brand.textSoft" wordBreak="break-all">
                   https://doi.org/10.1007/978-3-031-39141-5_10
                 </Link>
               </Text>

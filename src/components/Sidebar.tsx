@@ -72,7 +72,7 @@ const Sidebar = () => {
       closeOnInteractOutside={false}
     >
 
-              <Button position="fixed" bg='gray.600' top="2" left="2" onClick={()=>drawerOpenBtn(true)} zIndex="docked" color="lightgrey" >
+              <Button display={"none" } position="fixed" bg='gray.600' top="2" left="2" onClick={()=>drawerOpenBtn(true)} zIndex="docked" color="lightgrey" >
                 <FaList />
               </Button>
 

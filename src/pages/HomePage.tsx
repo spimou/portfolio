@@ -1,4 +1,5 @@
-import { Button, Flex, Heading, Image, Text } from '@chakra-ui/react'
+import { Button, Flex, Heading, Image, SimpleGrid, Text } from '@chakra-ui/react'
+import SkillCard, { type Skill } from '../components/SkillCard'
 import { Link as RouterLink } from 'react-router'
 import PageSection from '../components/PageSection'
 import PageArticle from '../components/PageArticle'
@@ -51,6 +52,30 @@ const PROJECTS: Project[] = [
       'Helps shipping companies spot wasted fuel and decide when a ship needs cleaning or maintenance.',
       'Developed the interface and how it consumes data, in collaboration with naval engineers.',
     ],
+  },
+]
+
+const SKILLS: Skill[] = [
+  {
+    title: 'Software Development',
+    groups: [
+      { label: 'Programming Languages', items: ['SQL', 'JavaScript', 'TypeScript', 'Python'] },
+      { label: 'Databases', items: ['PostgreSQL'] },
+      { label: 'Back-end & REST APIs', items: ['Node.js', 'Express.js', 'WebSockets'] },
+      { label: 'Front-end', items: ['React', 'React Router', 'Zustand'] },
+      { label: 'UX prototyping', items: ['Figma'] },
+      { label: 'AI-assisted Development', items: ['Claude Code'] },
+      { label: 'Version Control', items: ['Git'] },
+      { label: 'Containerization', items: ['Docker'] },
+    ],
+  },
+  {
+    title: 'GIS & GeoData Visualization',
+    groups: [{ items: ['GeoServer', 'Mapbox', 'MapLibre', 'PostGIS'] }],
+  }, 
+  {
+    title: 'Knowledge Engineering',
+    groups: [{ items: ['RDF', 'OWL', 'Protégé', 'Jena Fuseki', 'SPARQL', 'SWRL'] }],
   },
 ]
 
@@ -166,7 +191,12 @@ function HomePage() {
         </PageArticle>
 
         <PageArticle id="skills">
-            <Heading as="h1">Skills & Expertise</Heading> 
+            <Heading as="h1">Skills & Expertise</Heading>
+            <SimpleGrid columns={{ base: 1, md: 3 }} gap="6" mt="4">
+              {SKILLS.map((skill) => (
+                <SkillCard key={skill.title} {...skill} />
+              ))}
+            </SimpleGrid>
         </PageArticle>
 
         <PageArticle id="contact">
