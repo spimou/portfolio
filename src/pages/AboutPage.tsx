@@ -16,7 +16,7 @@ function AboutPage() {
 
         <PageArticle>
           <DownloadCvButton />
-          <Heading as="h1">Professional Experience</Heading>
+          <Heading as="h1">// Professional Experience</Heading>
 
           <Timeline.Root as="ol" listStyleType="none">
             <Timeline.Item as="li">
@@ -94,7 +94,7 @@ function AboutPage() {
         </PageArticle>
 
         <PageArticle>
-          <Heading as="h1">Projects</Heading>
+          <Heading as="h1">// Projects</Heading>
 
           <Heading as="h2" fontSize="lg">Single Digital Map (SDM)</Heading>
           <Text color="fg.muted" fontSize="sm">Front-End Developer, Terra – Mapping the Globe · 12 / 2023 – 08 / 2026</Text>
@@ -160,7 +160,7 @@ function AboutPage() {
         </PageArticle>
 
         <PageArticle>
-          <Heading as="h1">Skills & Expertise</Heading>
+          <Heading as="h1">// Skills & Expertise</Heading>
           <List.Root ps="5" gap="1">
             <List.Item><Text><b>Programming Languages</b> : SQL , JavaScript , TypeScript , Python</Text></List.Item>
             <List.Item><Text><b>Databases</b> : PostgreSQL</Text></List.Item>
@@ -176,7 +176,7 @@ function AboutPage() {
         </PageArticle>
 
                 <PageArticle>
-          <Heading as="h1">Education</Heading>
+          <Heading as="h1">// Education</Heading>
           <List.Root ps="5" gap="1">
             <List.Item><Text><b>Data Visualization Mentorship Program</b> , (2026)<p>Data Visualization Society</p></Text></List.Item>
             <List.Item><Text><b>PhD in Cultural Informatics</b> , (2019 – 2026)<p>Department of Cultural Technology and Communication, University of the Aegean</p></Text></List.Item>
@@ -186,7 +186,7 @@ function AboutPage() {
         </PageArticle>
 
         <PageArticle>
-          <Heading as="h1">Publications and Conference Papers</Heading>
+          <Heading as="h1">// Publications and Conference Papers</Heading>
           <List.Root as="ol" ps="5" gap="3">
             <List.Item>
               <Text>

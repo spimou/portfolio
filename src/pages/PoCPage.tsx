@@ -11,14 +11,14 @@ function PoCPage() {
       <PageSection>
 
         <PageArticle>
-            <Heading as="h1">Excavation Inspector</Heading> 
+            <Heading as="h1">// Excavation Inspector</Heading> 
             <Link  to="/excavation">
               Go to Proof Of Concept
             </Link>
         </PageArticle> 
 
         <PageArticle>
-            <Heading as="h1">Cargo Platform</Heading> 
+            <Heading as="h1">// Cargo Platform</Heading> 
         </PageArticle>         
 
 

@@ -20,7 +20,7 @@ const config = defineConfig({
     tokens: {
       colors: {
         brand: {
-          background: { value: "#252A28" }, // Main canvas
+                    background: { value: "#252A28" }, // Main canvas
           surface: { value: "#181614" }, // Cards
           elevated: { value: "#221E1B" }, // Hover / panels
           text: { value: "#FAFAF5" }, // Main text
@@ -69,10 +69,6 @@ export const system = createSystem(defaultConfig, config)
 
 
 
-
-
-
-
           //           background: { value: "#F3F0E8" }, // Main canvas
           // surface: { value: "#E4E0D5" }, // Cards
           // elevated: { value: "#221E1B" }, // Hover / panels
@@ -82,3 +78,9 @@ export const system = createSystem(defaultConfig, config)
           // secondary: { value: "#777C68" }, // Highlight
           // accent: { value: "#B66B4D" }, // Accent  
           // border: { value: "#A58A54" }, // Default borders
+
+
+
+
+
+

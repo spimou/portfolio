@@ -191,7 +191,7 @@ function HomePage() {
         </PageArticle>
 
         <PageArticle id="skills">
-            <Heading as="h1">Skills & Expertise</Heading>
+            <Heading as="h1">// Skills & Expertise</Heading>
             <SimpleGrid columns={{ base: 1, md: 3 }} gap="6" mt="4">
               {SKILLS.map((skill) => (
                 <SkillCard key={skill.title} {...skill} />
@@ -200,7 +200,7 @@ function HomePage() {
         </PageArticle>
 
         <PageArticle id="contact">
-            <Heading as="h1">Contact</Heading> 
+            <Heading as="h1">// Contact</Heading> 
             <SocialButtons />
         </PageArticle>
 
