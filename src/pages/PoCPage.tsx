@@ -5,8 +5,8 @@ import { Link as RouterLink } from 'react-router'
 import { IoDocument } from "react-icons/io5";
 
 
- const EX_URL = `${import.meta.env.BASE_URL}assets/Excavation_Inspector_Brief_Mousouris.pdf`
- const CA_URL = `${import.meta.env.BASE_URL}assets/Cargo_Platform_Brief_Mousouris.pdf`
+ const EX_URL = `${import.meta.env.BASE_URL}assets/Excavation_Inspector_Brief_Spiros_Mousouris.pdf`
+ const CA_URL = `${import.meta.env.BASE_URL}assets/Cargo_Platform_Brief_Spiros_Mousouris.pdf`
 
 function PoCPage() {
   return (
