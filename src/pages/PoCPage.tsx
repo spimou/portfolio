@@ -1,4 +1,4 @@
-import { Flex, Heading, Link, Text, Button, Accordion, Span, List, Stack } from '@chakra-ui/react'
+import { Flex, Heading, Image, Link, Text, Button, Accordion, Span, List, Stack } from '@chakra-ui/react'
 import PageSection from '../components/PageSection'
 import PageArticle from '../components/PageArticle'
 import { Link as RouterLink } from 'react-router'
@@ -15,20 +15,30 @@ function PoCPage() {
 
         <PageArticle gap="4">
           <Heading as="h1">// Excavation Inspector</Heading>
-          <Text  >
+          <Flex direction={{ base: 'column', sm: 'row' }} gap="4" align="flex-start">
+          <Image
+            src={`${import.meta.env.BASE_URL}assets/excavationPreview.png`}
+            alt="Excavation Inspector preview"
+            width={{ base: '100%',  sm: '40%' }}
+            flexShrink={0}
+          />
+          <Text as="div" className='prototypeDescr' flex="1" display="flex" flexDirection="column" gap="3" >
+          <Text as='div' gap='2'  >
             Many GIS applications, including those for archaeological excavations,
             face the issue of <Text as="i" color="brand.secondary">overlapping polygons</Text>, where their shapes, order and positions are
             <Text as="i" color="brand.secondary"> difficult to identify</Text>.
             </Text>
-            <Text  >
+            <Text as='div' gap='2' >
             I address this by <Text as="i" color="brand.secondary">extruding the selected polygons</Text>, allowing them to examine each polygon's shape,
             position and additional information.
             </Text> 
           <Text> 
             <Text as='span' color="brand.secondary"> ( TLDR </Text>: Click on yellow polygons and then click Extrude )
-          </Text> 
+          </Text>
+          </Text>
+          </Flex>
 
-          <Flex direction="row" justify="flex-end" gap="4" wrap="wrap"> 
+          <Flex direction="row" justify="flex-end" gap="4" wrap="wrap">
 
                   <Button asChild bg="brand.accent" color="brand.background" _hover={{ bg: 'brand.secondary' }}>
                     <a href={EX_URL} target="_blank" rel="noreferrer">
@@ -99,6 +109,14 @@ function PoCPage() {
 
         <PageArticle gap="4">
           <Heading as="h1">// Cargo Platform</Heading>
+          <Flex direction={{ base: 'column', md: 'row' }} gap="4" align="flex-start">
+          <Image
+            src={`${import.meta.env.BASE_URL}assets/cargoPreview.png`}
+            alt="Cargo Platform preview"
+            width={{ base: '100%', md: '30%' }}
+            flexShrink={0}
+          />
+          <Text as="div" className='prototypeDescr' flex="1" display="flex" flexDirection="column" gap="3" >
           <Text  >
             Many logistics and cargo tracking platforms track shipments as a single unit.
             In reality, <Text as="i" color="brand.secondary">shipments can change composition</Text> throughout their journey:
@@ -118,6 +136,8 @@ function PoCPage() {
           <Text alignSelf="flex-end">
             <small>Opens Figma Prototype in new tab. For desktop only</small>
           </Text>
+          </Text>
+          </Flex>
 
           <Flex direction="row" justify="flex-end" gap="4" wrap="wrap">
                   <Button asChild bg="brand.accent" color="brand.background" _hover={{ bg: 'brand.secondary' }}>
