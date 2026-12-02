@@ -109,11 +109,11 @@ function PoCPage() {
 
         <PageArticle gap="4">
           <Heading as="h1">// Cargo Platform</Heading>
-          <Flex direction={{ base: 'column', md: 'row' }} gap="4" align="flex-start">
+          <Flex direction={{ base: 'column', sm: 'row' }} gap="4" align="flex-start">
           <Image
             src={`${import.meta.env.BASE_URL}assets/cargoPreview.png`}
             alt="Cargo Platform preview"
-            width={{ base: '100%', md: '30%' }}
+            width={{ base: '100%', sm: '40%' }}
             flexShrink={0}
           />
           <Text as="div" className='prototypeDescr' flex="1" display="flex" flexDirection="column" gap="3" >
