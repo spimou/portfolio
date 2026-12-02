@@ -2,8 +2,11 @@ import { Flex, Heading, Link, Text, Button, Accordion, Span, List, Stack } from 
 import PageSection from '../components/PageSection'
 import PageArticle from '../components/PageArticle'
 import { Link as RouterLink } from 'react-router'
+import { IoDocument } from "react-icons/io5";
 
- 
+
+ const EX_URL = `${import.meta.env.BASE_URL}assets/Excavation_Inspector_Brief_Mousouris.pdf`
+ const CA_URL = `${import.meta.env.BASE_URL}assets/Cargo_Platform_Brief_Mousouris.pdf`
 
 function PoCPage() {
   return (
@@ -25,14 +28,15 @@ function PoCPage() {
             <Text as='span' color="brand.secondary"> ( TLDR </Text>: Click on yellow polygons and then click Extrude )
           </Text> 
 
-          <Flex direction="row" justify="flex-end" gap="4" wrap="wrap">
-            <Button
-              bg="brand.accent"
-              color="brand.background"
-              _hover={{ bg: 'brand.secondary' }}
-            >
-              <RouterLink to="/excavation">Download Brief</RouterLink>
-            </Button>
+          <Flex direction="row" justify="flex-end" gap="4" wrap="wrap"> 
+
+                  <Button asChild bg="brand.accent" color="brand.background" _hover={{ bg: 'brand.secondary' }}>
+                    <a href={EX_URL} target="_blank" rel="noreferrer">
+                      <IoDocument  aria-hidden />
+                      Download Brief
+                    </a>
+                  </Button>
+
             <Button
               bg="brand.accent"
               color="brand.background"
@@ -116,13 +120,12 @@ function PoCPage() {
           </Text>
 
           <Flex direction="row" justify="flex-end" gap="4" wrap="wrap">
-            <Button
-              bg="brand.accent"
-              color="brand.background"
-              _hover={{ bg: 'brand.secondary' }}
-            >
-              <RouterLink to="/excavation">Download Brief</RouterLink>
-            </Button>
+                  <Button asChild bg="brand.accent" color="brand.background" _hover={{ bg: 'brand.secondary' }}>
+                    <a href={CA_URL} target="_blank" rel="noreferrer">
+                      <IoDocument  aria-hidden />
+                      Download Brief
+                    </a>
+                  </Button>
             <Button
               bg="brand.accent"
               color="brand.background"
