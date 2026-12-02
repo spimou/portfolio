@@ -207,7 +207,7 @@ function AboutPage() {
             </List.Item>
             <List.Item>
               <div>
-                <Heading as="h2" fontSize="lg" fontWeight="normal">Semantic Web & Knowledge Engineering</Heading>
+                <Heading as="h2" fontSize="lg" fontWeight="normal">Knowledge Engineering</Heading>
                 <Text>RDF , OWL , Protégé , Apache Jena Fuseki , SPARQL , SWRL</Text>
               </div>
             </List.Item>

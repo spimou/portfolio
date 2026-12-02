@@ -31,16 +31,16 @@ const MapGate = () => {
         </Card.Header>
         <Card.Body gap="3">
           <Card.Description>
-            <p>Map imagery by MapTiler. </p>
-            <p>Your browser will them your IP address, like many other services </p>
-            <p>This is typical, to count the map usage and necessary to use the map .</p>
+            <p>Map imagery provided by MapTiler. </p>
+            <p>Like many other services, they see your IP address.</p>
+            <p>This is typical, to count the map usage.</p>
           </Card.Description>
-          <Link variant="underline" fontSize="sm" href="https://www.maptiler.com/privacy-policy/" target="_blank" rel="noreferrer">
+          <Link color={'brand.textSoft'} variant="underline" fontSize="sm" href="https://www.maptiler.com/privacy-policy/" target="_blank" rel="noreferrer">
             MapTiler privacy policy
           </Link>
         </Card.Body>
         <Card.Footer>
-          <Button onClick={() => setRequested(true)}>Load map</Button>
+          <Button onClick={() => setRequested(true)}>Load map ?</Button>
         </Card.Footer>
       </Card.Root>
     </Center>

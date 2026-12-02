@@ -50,7 +50,7 @@ const PROJECTS: Project[] = [
     points: [
       'Shows how ships are performing through live data, maps and charts.',
       'Helps shipping companies spot wasted fuel and decide when a ship needs cleaning or maintenance.',
-      'Developed the interface and how it consumes data, in collaboration with naval engineers.',
+      'I developed the interface and how it consumes data, in collaboration with naval engineers.',
     ],
   },
 ]
