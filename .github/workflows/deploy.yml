@@ -51,12 +51,35 @@ jobs:
         run: npm run build
 
       # GitHub Pages has no fallback for client-side routes, so each route in
-      # src/App.tsx gets a copy of index.html. Add new routes to this list.
-      - name: Copy index.html for each route
+      # src/App.tsx gets a copy of index.html with its own title, description
+      # and canonical/og URLs (for crawlers and link previews that skip JS).
+      # Add new routes to the list: route|title|description
+      # (keep "|" and "&" out of titles and descriptions: sed uses them)
+      - name: Create a page for each route
         run: |
-          for page in about poc contact excavation 404; do
-            cp dist/index.html "dist/$page.html"
-          done
+          BASE="https://spimou.github.io/portfolio"
+          while IFS='|' read -r route label desc; do
+            out="dist/$route.html"
+            cp dist/index.html "$out"
+            [ -z "$desc" ] && continue
+            title="$label - Spiros Mousouris, PhD - Software Dev, GeoData Viz"
+            sed -i \
+              -e "s|<title>.*</title>|<title>$title</title>|" \
+              -e "s|\(name=\"description\" content=\)\"[^\"]*\"|\1\"$desc\"|" \
+              -e "s|\(property=\"og:description\" content=\)\"[^\"]*\"|\1\"$desc\"|" \
+              -e "s|\(name=\"twitter:description\" content=\)\"[^\"]*\"|\1\"$desc\"|" \
+              -e "s|\(property=\"og:title\" content=\)\"[^\"]*\"|\1\"$title\"|" \
+              -e "s|\(name=\"twitter:title\" content=\)\"[^\"]*\"|\1\"$title\"|" \
+              -e "s|\(rel=\"canonical\" href=\)\"[^\"]*\"|\1\"$BASE/$route\"|" \
+              -e "s|\(property=\"og:url\" content=\)\"[^\"]*\"|\1\"$BASE/$route\"|" \
+              "$out"
+          done <<'ROUTES'
+          about|About|CV of Spiros Mousouris, PhD: professional experience, geodata, platform and web projects, skills in Software Development, GIS, GeoData Visualization, Knowledge Engineering and education and publications.
+          poc|Prototypes|Prototypes by Spiros Mousouris: Excavation Inspector, which extrudes overlapping map polygons in 3D, and Cargo Platform, which tracks how shipments change parts.
+          contact|Contact|Get in touch with Spiros Mousouris, PhD, for WebGIS, geodata visualization and software development work.
+          excavation|Excavation Inspector|Interactive demo: select overlapping archaeological polygons on a satellite map and extrude them in 3D to see their shape, size and order. Built with MapLibre and Zustand.
+          404||
+          ROUTES
 
       - name: Setup Pages
         uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6

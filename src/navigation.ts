@@ -12,7 +12,7 @@ export const NAV_ITEMS: NavItem[] = [
 ]
 
 // Keep in sync with the <title> in index.html
-const SITE_TITLE = 'Spiros Mousouris, PhD | Software Dev & GeoData Viz'
+const SITE_TITLE = 'Spiros Mousouris, PhD - Software Dev, GeoData Viz'
 
 // Pages that have their own title but no entry in the nav
 const OTHER_PAGES: NavItem[] = [{ label: 'Excavation Inspector', to: '/excavation' }]
